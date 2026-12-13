@@ -1,3 +1,6 @@
+#Lien github
+https://github.com/aliya-ouedraogo/Dclic_niv_avance_semaine1.git
+
 # Activité 1 – Version MVC : Application d'émissions de streaming
 
 <img width="170" height="375" alt="accueil" src="https://github.com/user-attachments/assets/6c65518f-95c8-4fd5-a5d9-4f05aeac7777" />
