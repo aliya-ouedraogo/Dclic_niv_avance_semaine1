@@ -1,5 +1,9 @@
 # Activité 1 – Version MVC : Application d'émissions de streaming
 
+<img width="170" height="375" alt="accueil" src="https://github.com/user-attachments/assets/6c65518f-95c8-4fd5-a5d9-4f05aeac7777" />
+
+<img width="173" height="374" alt="details" src="https://github.com/user-attachments/assets/533aae8d-db4d-46fa-b1a3-df990bdfd60c" />
+
 Application Flutter qui affiche une grille réactive d'émissions, un écran de détail (animation Hero, diffusions aléatoires, favoris) et une barre de navigation inférieure, **organisée selon le modèle MVC**.
 
 ## Arborescence
@@ -30,7 +34,7 @@ docs/schema_mvc.png                    # schéma des échanges
 | **Vue** | Affiche les données reçues, capte les clics et les remonte (callback `onTap`, `toggleFavori`). La **navigation** (`Navigator.push`) est faite ici. | Aucun calcul métier, aucune génération de données. |
 
 ## Schéma des échanges
-![Schéma MVC](docs/schema_mvc.png)
+![Schéma MVC](streaming_mvc/docs/schema_mvc.png)
 
 ```mermaid
 sequenceDiagram
